@@ -1,0 +1,18 @@
+ILMAH Workflow Summary Report
+========================================
+
+Generated: 2025-08-06 12:02:28
+
+Research Sources: 2
+Paper Sections: 7
+Active Assignments: 3
+Target Word Count: 5850
+
+Paper Structure:
+  1. Abstract: planning (250 words)
+  2. Introduction: planning (800 words)
+  3. Integrated Systems Description: planning (1200 words)
+  4. Crew Assessment Methodology: planning (1000 words)
+  5. Mission Simulation Results: planning (1500 words)
+  6. Discussion & Future Work: planning (800 words)
+  7. Conclusion: planning (300 words)

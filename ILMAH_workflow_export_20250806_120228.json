@@ -1,0 +1,158 @@
+{
+  "research_sources": [
+    {
+      "topic": "Integrated Planetary Outpost",
+      "source": "Van Broock et al. (2015) - Integrated Planetary Outpost Simulation",
+      "relevance": "High",
+      "notes": "Core UND research on habitat integration, crew assessment, sleep studies",
+      "date_added": "2025-08-06",
+      "status": "pending"
+    },
+    {
+      "topic": "Space Analog Missions",
+      "source": "International MoonBase Alliance - HI-SEAS Studies",
+      "relevance": "High",
+      "notes": "Analog mission protocols, crew selection, operational procedures",
+      "date_added": "2025-08-06",
+      "status": "pending"
+    }
+  ],
+  "paper_structure": {
+    "1. Abstract": {
+      "word_count": 250,
+      "status": "planning",
+      "key_points": [
+        "ILMAH mission objectives",
+        "Integrated systems approach",
+        "Crew assessment methodologies",
+        "Key findings and implications"
+      ]
+    },
+    "2. Introduction": {
+      "word_count": 800,
+      "status": "planning",
+      "key_points": [
+        "Lunar mission background",
+        "Human factors challenges",
+        "Analog research importance",
+        "UND HSL contributions"
+      ]
+    },
+    "3. Integrated Systems Description": {
+      "word_count": 1200,
+      "status": "planning",
+      "key_points": [
+        "Inflatable Habitat design",
+        "Electrical Rover specifications",
+        "NDX-2AT space suits",
+        "Airlock and tunnel systems"
+      ]
+    },
+    "4. Crew Assessment Methodology": {
+      "word_count": 1000,
+      "status": "planning",
+      "key_points": [
+        "Psychophysiological monitoring",
+        "Sleep and circadian assessment",
+        "Performance evaluation tools",
+        "Stress and workload measures"
+      ]
+    },
+    "5. Mission Simulation Results": {
+      "word_count": 1500,
+      "status": "planning",
+      "key_points": [
+        "10-day mission outcomes",
+        "System performance data",
+        "Crew adaptation patterns",
+        "Operational challenges"
+      ]
+    },
+    "6. Discussion & Future Work": {
+      "word_count": 800,
+      "status": "planning",
+      "key_points": [
+        "Implications for lunar missions",
+        "System improvements needed",
+        "Scaling considerations",
+        "Research recommendations"
+      ]
+    },
+    "7. Conclusion": {
+      "word_count": 300,
+      "status": "planning",
+      "key_points": [
+        "Summary of achievements",
+        "Contribution to field",
+        "Next steps"
+      ]
+    }
+  },
+  "technical_specs": {
+    "Inflatable_Habitat": {
+      "dimensions": "13m x 3m x 3m",
+      "crew_capacity": 4,
+      "areas": [
+        "4 sleeping quarters",
+        "bathroom",
+        "kitchen/galley",
+        "laboratory"
+      ],
+      "construction": "Inflatable structure with rigid internal frame",
+      "benefits": [
+        "Lower mass",
+        "Compact stowage",
+        "Large internal volume"
+      ]
+    },
+    "Electrical_Rover": {
+      "crew_capacity": "2 normal, 4 emergency",
+      "features": [
+        "Radio communication",
+        "360\u00b0 viewing cupola",
+        "Night illumination"
+      ],
+      "sample_capacity": "8 kg rocks/soil",
+      "construction": "Fiberglass/epoxy composite shell",
+      "integration": "Suit ports, habitat tunnel connection"
+    },
+    "NDX2AT_Suits": {
+      "design_basis": "NDX-2 lunar prototype",
+      "configuration": "Two-piece planetary suits",
+      "target_env": "Martian surface operations",
+      "features": [
+        "Mobility optimization",
+        "Dust mitigation",
+        "Rover integration"
+      ],
+      "connection": "Suit ports on electrical rover"
+    }
+  },
+  "assignments": [
+    {
+      "author": "Lead Author",
+      "section": "Introduction & Background",
+      "deadline": "2024-02-15",
+      "notes": "Focus on UND HSL contributions",
+      "status": "assigned",
+      "assigned_date": "2025-08-06"
+    },
+    {
+      "author": "Technical Lead",
+      "section": "Systems Description",
+      "deadline": "2024-02-20",
+      "notes": "Include detailed specifications",
+      "status": "assigned",
+      "assigned_date": "2025-08-06"
+    },
+    {
+      "author": "Data Analyst",
+      "section": "Results & Analysis",
+      "deadline": "2024-02-25",
+      "notes": "Statistical analysis and visualization",
+      "status": "assigned",
+      "assigned_date": "2025-08-06"
+    }
+  ],
+  "export_timestamp": "20250806_120228"
+}
